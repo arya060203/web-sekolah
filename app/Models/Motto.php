@@ -1,0 +1,12 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Motto extends Model
+{
+    protected $table = 'mottos';
+
+    protected $fillable = ['judul', 'isi'];
+}

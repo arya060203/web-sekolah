@@ -1,0 +1,75 @@
+/* NAVBAR */
+nav.navbar {
+  position: relative !important;
+  z-index: 9999 !important;
+  background-color: #0d6efd !important;
+}
+
+.navbar-nav {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+}
+
+.navbar-nav .nav-item {
+  flex: 0 0 auto !important;
+}
+
+.navbar-nav .nav-link {
+  white-space: nowrap !important;
+  padding: 6px 12px !important;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link.active {
+  color: #fff !important;
+  font-weight: 700;
+  border-bottom: 2px solid #fff;
+}
+
+/* BODY */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* FOOTER */
+footer {
+  font-size: 14px;
+}
+
+/* HERO SECTION */
+.hero-section {
+  height: 70vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+  ),
+  url('/img/hero-sekolah.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* ANIMASI */
+.animate-fade {
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+}
+
+.animate-fade-delay {
+  opacity: 0;
+  animation: fadeIn 1.4s forwards;
+}
+
+.animate-fade-delay2 {
+  opacity: 0;
+  animation: fadeIn 1.8s forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
